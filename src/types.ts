@@ -29,15 +29,17 @@ export interface CompanyInfo {
   email: string;
 }
 
-// Map of imported images
+// Map of imported images using Vite's BASE_URL to support GitHub Pages and custom domains
+const BASE_PATH = (import.meta as any).env?.BASE_URL || "/";
+
 export const IMAGES = {
-  logo: "/images/asds_logo_1783360285932.jpg",
-  hero: "/images/refinery_hero_1783357720446.jpg",
-  hydraulicWrench: "/images/asds_real_project_1.jpg", // Real operational worker using a hydraulic torque wrench
-  overhaul: "/images/asds_real_project_2.jpg",        // Real shell-and-tube internal grids
-  placeholder1: "/images/asds_real_project_3.jpg",    // Real workers on pipeline with white gate valve
-  placeholder2: "/images/asds_real_project_4.jpg",    // Real cylindrical condenser column with internal baffles
-  placeholder3: "/images/refinery_gas_lines_1783360853750.jpg"      // Real gas/refinery pipelines
+  logo: `${BASE_PATH}images/asds_logo_1783360285932.jpg`,
+  hero: `${BASE_PATH}images/refinery_hero_1783357720446.jpg`,
+  hydraulicWrench: `${BASE_PATH}images/asds_real_project_1.jpg`, // Real operational worker using a hydraulic torque wrench
+  overhaul: `${BASE_PATH}images/asds_real_project_2.jpg`,        // Real shell-and-tube internal grids
+  placeholder1: `${BASE_PATH}images/asds_real_project_3.jpg`,    // Real workers on pipeline with white gate valve
+  placeholder2: `${BASE_PATH}images/asds_real_project_4.jpg`,    // Real cylindrical condenser column with internal baffles
+  placeholder3: `${BASE_PATH}images/refinery_gas_lines_1783360853750.jpg`      // Real gas/refinery pipelines
 };
 
 export const COMPANY_DATA: CompanyInfo = {
