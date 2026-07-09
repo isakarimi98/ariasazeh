@@ -1,0 +1,6 @@
+{
+  "name": "آریا سازه دلاوران صنعت",
+  "description": "وب سایت شرکتی رسمی شرکت آریا سازه دلاوران صنعت - ارائه دهنده خدمات هیدرولیک و ماشین آلات صنایع نفت و گاز و پتروشیمی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
